@@ -1,0 +1,47 @@
+/* Fonturi și culori generale */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Fiecare secțiune */
+section {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Titluri secțiuni */
+h1 {
+    color: #0055a5;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Paragrafe */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 5px 0;
+}
+
+/* Liste */
+ul {
+    margin-left: 20px;
+}
+
+/* Imagini */
+.imagine {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+    opacity: 0.9;
+    max-width: 100%;
+    height: auto;
+}
